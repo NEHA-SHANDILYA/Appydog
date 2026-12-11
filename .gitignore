@@ -1,10 +1,17 @@
-/node_modules
-
+# Environment variables
 .env
 .env.*
 !.env.example
 
+# Dependencies
 node_modules/
+
+# Logs and uploads
 logs/
 uploads/
+
+# System files
 .DS_Store
+
+# Firebase credentials
+config/dgnotification-53224-firebase-adminsdk-r8ho5-8cdbba28f9.json
