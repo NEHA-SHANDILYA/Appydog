@@ -1,0 +1,30 @@
+{
+    "profileImage": {
+        "key_name": "profileImage",
+        "nick_name": "profile image",
+        "type": "image",
+        "prefix": "dp_",
+        "supportExt": [
+            "jpg",
+            "jpeg",
+            "png"
+        ],
+        "allowMultiple": false,
+        "storage": "S3",
+        "dir": "user_dp"
+    },
+    "productImage": {
+        "key_name": "productImage",
+        "nick_name": "product image",
+        "type": "image",
+        "prefix": "product",
+        "supportExt": [
+            "jpg",
+            "jpeg",
+            "png"
+        ],
+        "allowMultiple": false,
+        "storage": "S3",
+        "dir": "product"
+    }
+}
